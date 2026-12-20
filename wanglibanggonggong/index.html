@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王丽帮公公_儿媳照顾公公的家庭故事_王丽帮公公记录与经验</title>
+<meta name="description" content="王丽帮公公专题页面，记录儿媳陪伴公公就医、康复锻炼与居家照护的日常，分享照护安排、沟通经验与家庭分工做法，呈现真实的代际温情。">
+<meta name="keywords" content="王丽帮公公,儿媳照顾公公,居家照护,家庭陪伴">
+<meta name="author" content="王丽帮公公编辑组">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="canonical" href="https://www.wanglifugengong.example/">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-soft:#e4f2f1;
+  --accent:#e0713a;
+  --accent-soft:#fdece1;
+  --ink:#1c2b2f;
+  --ink-2:#44585d;
+  --line:#d3e2e1;
+  --bg:#f5f9f9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,80,77,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(.95rem,.55vw + .78rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:.16em}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--white);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:12px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:.22s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{padding:3.2rem 0 3rem;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(224,113,58,.18),rgba(31,111,107,.06) 62%,transparent 72%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a64b1d;border-radius:999px;
+  padding:.22rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+h1{
+  font-size:clamp(1.75rem,4vw + .5rem,2.9rem);line-height:1.28;margin:.85rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);margin:0 0 1.4rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;color:var(--ink-2);font-size:.88rem;margin-bottom:1.5rem}
+.hero-meta b{color:var(--brand-dark)}
+.hero-img{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(.6deg);
+}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure-caption{font-size:.78rem;color:var(--ink-2);margin:.55rem .2rem 0}
+
+/* 按钮 */
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.7rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn-row{display:flex;gap:.75rem;flex-wrap:wrap}
+
+/* 通用板块 */
+section{padding:3.1rem 0}
+.section-head{max-width:62ch;margin-bottom:1.9rem}
+h2{font-size:clamp(1.32rem,2.2vw + .5rem,1.85rem);margin:.4rem 0 .55rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.5}
+
+/* 数据卡 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;transition:.25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d8d6}
+.stat b{display:block;font-size:clamp(1.5rem,2.4vw + .6rem,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d8d6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.4rem}
+.tag{
+  background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;
+  font-size:.74rem;font-weight:700;padding:.14rem .62rem;
+}
+.tag.amber{background:var(--accent-soft);color:#a64b1d}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;min-width:220px;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;color:var(--ink);
+  outline:none;width:100%;padding:.2rem 0;
+}
+.search-box input::placeholder{color:#8ea3a6}
+.filter-status{font-size:.84rem;color:var(--ink-2);width:100%;margin-top:-1rem}
+.empty-note{padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.card[hidden]{display:none}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.6rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1rem;margin:.15rem 0 .35rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 图片图文区 */
+.scene{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.scene img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.scene.reverse .scene-text{order:2}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800}
+
+/* 交互区：引用/点赞 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.8rem;
+}
+.quote-card blockquote{margin:0;font-size:.94rem;color:var(--ink-2)}
+.quote-card blockquote::before{content:"“";color:var(--brand);font-size:1.5rem;line-height:0;vertical-align:-.3rem}
+.author{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:auto}
+.author-name{font-size:.86rem;font-weight:700;color:var(--brand-dark)}
+.actions{display:flex;gap:.4rem}
+.pill{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.28rem .72rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.pill:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#b9d8d6}
+.pill.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.pill.fav.on{background:var(--accent);border-color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;transition:.2s;
+}
+.faq details[open]{border-color:#b9d8d6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.97rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .95rem;color:var(--ink-2);font-size:.92rem}
+
+/* 订阅/投稿 */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#2a8b86 55%,#3f9c90 100%);
+  border-radius:24px;color:#fff;padding:clamp(1.6rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.9);margin:0}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.26)}
+
+/* 订阅表单提示 */
+.hint{font-size:.82rem;color:var(--ink-2);margin:.6rem 0 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 页脚 */
+footer{background:#123f3c;color:#cfe4e2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#cfe4e2;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a8c8c5;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;width:46px;height:46px;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(20,80,77,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#123f3c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,40,38,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:160;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:var(--white);border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-panel p{color:var(--ink-2);font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .hero{padding:2rem 0 2.2rem}
+  .grid-3,.quote-grid,.grid-2,.scene{grid-template-columns:1fr}
+  .scene.reverse .scene-text{order:0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .search-box{margin-left:0;width:100%}
+  section{padding:2.3rem 0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"王丽帮公公",
+  "url":"https://www.wanglifugengong.example/",
+  "description":"记录王丽帮公公就医陪诊、居家康复与日常照护的专题内容，分享儿媳照顾公公的经验与家庭分工做法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"王丽帮公公编辑组",
+    "url":"https://www.wanglifugengong.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wanglifugengong.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"王丽",
+  "jobTitle":"家庭照护记录者",
+  "description":"王丽帮公公完成复查陪诊与居家康复的日常记录者。",
+  "knowsAbout":["王丽帮公公","儿媳照顾公公","居家照护","家庭陪伴"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="王丽帮公公 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>王丽帮公公<small>WANG LI HELPING PAPA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#about">照护概览</a></li>
+        <li><a class="active" href="#records">日常记录</a></li>
+        <li><a href="#method">照护方法</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#voices">家人声音</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">参与一起</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭照护 · 陪伴记录</span>
+        <h1>王丽帮公公，把<em>照护</em>变成一家人的<em>默契</em></h1>
+        <p class="lead">从陪公公做复查、整理用药盒，到晚饭后陪他走完那三千步，王丽帮公公这件事，正在一个普通家庭里慢慢发生。这里有流程、有经验，也有磕碰之后的调整，让每一次照护都落到实处。</p>
+        <div class="hero-meta">
+          <span>记录人：<b>王丽</b></span>
+          <span>更新时间：<b>2026年12月</b></span>
+          <span>记录条数：<b>32</b></span>
+          <span>城市：<b>杭州·拱墅</b></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#records">查看日常记录</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=900&q=70" alt="王丽帮公公整理出门复查需要的资料袋和药盒" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 照护概览 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">照护概览</span>
+        <h2>王丽帮公公的半年：把琐碎过成有章法的事</h2>
+        <p>王丽帮公公并不是一个抽象的说法。它是一张贴在冰箱上的时间表、一个装满病历的帆布袋、一句“爸，今天先走两圈行不行”。短短半年，家里从手忙脚乱，慢慢找到了节奏。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>个月的持续记录</span></div>
+        <div class="stat"><b>14</b><span>次陪公公门诊复查</span></div>
+        <div class="stat"><b>3100</b><span>步 · 日均陪伴散步</span></div>
+        <div class="stat"><b>4</b><span>位家人加入的分工小组</span></div>
+      </div>
+      <div class="grid-2" style="margin-top:2rem">
+        <div>
+          <h3>起因很简单，就是一次没人陪的复查</h3>
+          <p>去年入冬之后，公公的血压记录开始飘，医生要求每两周复查一次。丈夫在外地跑项目，婆婆腿脚慢，王丽帮公公第一次把请假条递给了单位。她原本以为只是陪一趟医院，后来才发现，陪诊只是开头，真正要处理的是生活里的每一件小事：药怎么分、饭怎么清淡、夜里起几次、复查单什么时候放回袋子里。</p>
+          <p>这也是王丽帮公公最值得被记录的地方。照护不是一次性的努力，而是把重复的动作做稳。她把每次门诊的问题写成三条，把医生的嘱咐抄在家里的白板角落，把公公的步数记在一本旧台历背面。半年之后翻回去看，家里的紧张感淡了，公公也愿意主动说“今天该走了”。</p>
+        </div>
+        <div>
+          <h3>儿媳照顾公公，最要紧的是把话说轻</h3>
+          <p>照护里最难的往往不是体力活，而是语气。王丽帮公公的早期教训是，提醒吃药说得太急，公公会觉得被管着；拉着他出门运动，公公会觉得被当成病人。后来她换了个方式，把“你应该”改成“我们一起去”，把命令改成选择，比如“今天走二十五分钟还是三十分钟”。</p>
+          <p>儿媳照顾公公，分寸感是核心。王丽帮公公坚持两个原则：一是涉及身体的事，一定当面说清楚，不背着公公和医生商量；二是涉及自尊的事，尽量不在外人面前讨论。家里的白板只写提醒，不写评价。这样坚持几个月，公公开始自己关心复查时间，也会叮嘱王丽早点休息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常记录 -->
+  <section id="records">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">日常记录</span>
+        <h2>王丽帮公公的日常记录：可检索、可复查的照护片段</h2>
+        <p>以下记录按类别整理，可点击标签筛选，也可以在搜索框里输入关键词查看相关条目。每一条都来自真实发生过的照护环节，方便家人之间对照安排。</p>
+      </div>
+      <div class="filters" role="group" aria-label="记录筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="就医" aria-pressed="false">就医陪诊</button>
+        <button class="chip" type="button" data-filter="饮食" aria-pressed="false">饮食调理</button>
+        <button class="chip" type="button" data-filter="运动" aria-pressed="false">康复运动</button>
+        <button class="chip" type="button" data-filter="沟通" aria-pressed="false">沟通相处</button>
+        <div class="search-box">
+          <label class="sr-only" for="recordSearch">搜索照护记录</label>
+          <input id="recordSearch" type="search" placeholder="搜索记录，如 复查、药盒…" autocomplete="off">
+        </div>
+        <p class="filter-status" id="filterStatus" role="status" aria-live="polite">共 6 条记录</p>
+      </div>
+
+      <div class="grid-3" id="recordGrid">
+        <article class="card" data-cat="就医" data-keys="复查 门诊 资料袋 血糖 陪诊">
+          <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=700&q=70" alt="王丽帮公公在诊室外核对复查项目清单" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">就医陪诊</span><span class="tag amber">每月两次</span></div>
+            <h3>复查前的那个帆布袋</h3>
+            <p>王丽帮公公在门诊前一天晚上把病历本、检查单、医保卡和一张手写便条装进同一个帆布袋。便条上只有三句话：最近睡得好不好、腿有没有肿、药有没有漏。她说，这样进诊室不慌，想问的也不会忘。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="饮食" data-keys="低盐 蔬菜 杂粮 晚饭 汤">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=70" alt="王丽为公公准备的少盐清淡家常饭菜与杂粮饭" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">饮食调理</span></div>
+            <h3>盐罐换成了带刻度的小勺</h3>
+            <p>公公口味重，戒盐不现实。王丽帮公公的方法是替换而不是硬扛：把盐罐换成刻度小勺，用香菇水、柠檬皮和少量生抽提味，晚饭固定添一份清炒时蔬。半个月后，公公自己尝得出“淡了点也好吃”。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="运动" data-keys="散步 步数 台阶 拉伸 晚饭后">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="傍晚王丽陪公公在小区步道上慢走锻炼" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">康复运动</span><span class="tag amber">每日晚饭后</span></div>
+            <h3>三千步，分成三段走</h3>
+            <p>公公一开始走十分钟就喊累。王丽帮公公把三千步拆成三段，每段十分钟，中间坐着聊几句。现在他们沿小区最平的那条路走，遇到熟人打个招呼，回来正好把药吃完。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="沟通" data-keys="白板 提醒 语气 商量 意见">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="王丽和公公在餐桌旁一起商量下周的照护安排" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">沟通相处</span></div>
+            <h3>白板上只写提醒，不写评价</h3>
+            <p>王丽帮公公立下规矩：白板上可以写时间、写剂量、写复查日期，但不写“怎么又忘了”。她说，一旦出现评价，公公就会把白板遮起来，提醒也就失去了意义。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="就医" data-keys="药盒 分装 复诊 医生 记录">
+          <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=700&q=70" alt="分装好的每日药盒与随身的照护记录本" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">就医陪诊</span></div>
+            <h3>药盒从七格换成十四格</h3>
+            <p>公公夜里起得频繁，早上容易记混。王丽帮公公把七格药盒换成早晚两排的十四格，并在盒盖贴上颜色标签。改变不大，但家人接手时一眼就能看懂，谁也不用临时打电话确认。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="饮食" data-keys="早餐 燕麦 鸡蛋 牛奶 作息">
+          <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=70" alt="王丽准备的温和早餐燕麦粥与牛奶" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">饮食调理</span></div>
+            <h3>早餐固定三样，减少犹豫</h3>
+            <p>吃什么最耗时。王丽帮公公把早餐固定为温粥、鸡蛋、半杯奶，偶尔换成豆浆和全麦馒头。固定下来后，公公早上不再等，起床洗漱完就能坐下吃，整个早晨都顺了。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的记录，换一个关键词试试，比如“药盒”“散步”。</p>
+    </div>
+  </section>
+
+  <!-- 照护方法 -->
+  <section id="method" style="background:var(--white)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">照护方法</span>
+        <h2>看得见的三个动作：谁来管、怎么管、管到哪一步</h2>
+        <p>王丽帮公公的经验并不复杂，核心是三件事被落实：分工写清楚、动作拆细小、结果能回看。以下做法在家里试过半年，目前仍在调整。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">分工</span></div>
+            <h3>家庭分工表贴在冰箱门内侧</h3>
+            <p>王丽负责门诊陪诊与用药，丈夫负责周末采购与大件搬运，婆婆负责白天陪伴和简单对答，小姑子每月远程对账复核一次。儿媳照顾公公并不意味着全部包揽，明确“谁在什么时候做什么”，比谁更辛苦更重要。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">记录</span></div>
+            <h3>用一本旧台历记下三件事</h3>
+            <p>王丽帮公公每晚在台历格子里写三项：走了多少步、药有没有按时吃、睡得好不好。不需要长篇记录，也不追求精确数据。三个月后医生问起作息，这几行字比口头回忆更可靠。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">边界</span></div>
+            <h3>遇到拿不准的事，先问再动</h3>
+            <p>居家照护的边界感常被忽略。王丽帮公公定了三条线：不擅自加减药物、不代替公公做身体相关的决定、不在家族群里讨论病情。她说，守住这三条，照护才有分寸，家人之间也少了很多争执。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene" style="margin-top:2.6rem">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="厨房台面上摆着少数盐勺、量杯和记录用药的小本子" loading="lazy" width="800" height="600">
+        <div class="scene-text">
+          <span class="eyebrow">工具清单</span>
+          <h2>家里真正用顺手的那几样东西</h2>
+          <p>王丽帮公公并没有买一堆专业器械。真正反复用到的，只有随手能拿到的小物件：一只刻度勺、一块白板、一个十四格药盒、一本旧台历、一张固定在冰箱门内的分工表。工具越少，家人越愿意坚持。</p>
+          <ul class="checklist">
+            <li>刻度盐勺：控制味道，也让公公看得见“淡”是怎么来的</li>
+            <li>白板：只写时间和剂量，不写评价</li>
+            <li>十四格药盒：早晚两排，颜色区分，家人都能接手</li>
+            <li>旧台历：每天三行字，回看时最有说服力</li>
+            <li>帆布袋：复查资料一袋集中，出门不落东西</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">时间线</span>
+        <h2>王丽帮公公的半年时间线</h2>
+        <p>从第一次陪诊到如今稳定的日常，中间有过反复，也有过和公公互相磨合的过程。按时间回看，能看清哪些做法真正有效。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-06-08">2026年6月</time>
+          <h3>第一次陪公公出门复查</h3>
+          <p>王丽帮公公提前一周把要问的问题写在纸条上，结果在诊室门口发现医保卡落在了家里。那次之后，帆布袋就成了固定流程，出门前必查三样。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-20">2026年7月</time>
+          <h3>把午饭的盐减掉三分之一</h3>
+          <p>刚开始公公吃两口就放下筷子。王丽帮公公没有硬劝，而是把清炒换成蒸煮，再加一点香菇水提香，两周之后公公主动说“这样也行”。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-05">2026年9月</time>
+          <h3>晚饭后的散步成了固定节目</h3>
+          <p>从十分钟到三段十分钟，公公的步数慢慢稳住。王丽帮公公把路线固定在小区别墅区外侧的平路，走完正好赶上药点，不用再单独提醒。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-18">2026年10月</time>
+          <h3>一次争执之后的调整</h3>
+          <p>因为忘记吃药，家里起了小小的争执。王丽帮公公把提醒交给白板和药盒，把口头催促减到最少。她说，靠工具比靠脾气可靠。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月</time>
+          <h3>复查结果稳定，分工表更新</h3>
+          <p>最近一次复查，公公的指标比三个月前平稳。家庭分工表删掉了两项已经不需要督促的动作，多了“周末陪公公理发”这样一条生活化的安排。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 家人声音 -->
+  <section id="voices" style="background:var(--white)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">家人声音</span>
+        <h2>照护这件事，家里人怎么说</h2>
+        <p>王丽帮公公的过程中，家人各有各的体会。以下三条来自家里的日常对话整理，可以点赞或收藏，方便以后再回来看。</p>
+      </div>
+      <div class="quote-grid" id="quoteGrid">
+        <article class="quote-card">
+          <blockquote>她从来不催我，就说“爸，走两圈？”走不动了也陪我坐着。我这把年纪，最怕被人当成病人。</blockquote>
+          <div class="author">
+            <span class="author-name">公公 · 72岁</span>
+            <div class="actions">
+              <button class="pill like" type="button" data-base="46" aria-pressed="false">♡ 46</button>
+              <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <blockquote>分工表真的有用。以前我以为照顾老人是小事，摊开一看才知道有这么多环节，谁也不该默认扛着。</blockquote>
+          <div class="author">
+            <span class="author-name">丈夫 · 周末采购</span>
+            <div class="actions">
+              <button class="pill like" type="button" data-base="31" aria-pressed="false">♡ 31</button>
+              <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <blockquote>儿媳照顾公公，最难的是说话的分寸。王丽把白板用起来以后，家里吵嘴少了很多，我也学着不唠叨。</blockquote>
+          <div class="author">
+            <span class="author-name">婆婆 · 日常陪伴</span>
+            <div class="actions">
+              <button class="pill like" type="button" data-base="27" aria-pressed="false">♡ 27</button>
+              <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>关于王丽帮公公，大家问得最多的几件事</h2>
+        <p>点击问题展开或收起，内容按家庭实际情况整理，供有类似照护需求的读者参考。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>儿媳照顾公公，日常最容易忽略什么？</summary>
+          <p>最容易忽略的其实是“变更通知”。家里谁临时换了班、谁负责买药、谁陪复查，如果只在微信里说一句，很容易漏掉。王丽帮公公的做法是把变更也写在冰箱门内的分工表上，纸质记录比口头约定更稳。</p>
+        </details>
+        <details>
+          <summary>老人不愿意配合散步或吃药，怎么办？</summary>
+          <p>先别急着讲道理。王丽帮公公的经验是给两个都能接受的选择，例如“走二十分钟还是三十分钟”，把决定权交回去。同时把动作拆小，十分钟一段，中间可以坐一坐。另外，把身体上的抵触原因和情绪上的抵触分开看，能减少很多摩擦。</p>
+        </details>
+        <details>
+          <summary>陪诊前需要准备哪些材料？</summary>
+          <p>王丽帮公公固定在帆布袋里放四样：病历本、最近检查单、医保卡、一张写有三条问题的便条。临出门前逐项核对一遍，避免到了医院才发现少东西。便条上的问题最好写具体，比如“最近腿肿要不要调整用药”，而不是“身体的情况怎么样”。</p>
+        </details>
+        <details>
+          <summary>久病床前的心理压力怎么缓解？</summary>
+          <p>别把照护当成一个人的事。王丽帮公公选择把分工写清楚，并且每周给自己留出固定休息时间，由家人接手。家里允许出现“这件事今天没做好”，但把守住的边界和用药安全放在第一位，情绪才不至于一直绷着。</p>
+        </details>
+        <details>
+          <summary>居家照护可以记录哪些内容？</summary>
+          <p>越少越能坚持。王丽帮公公只在台历上记三项：步数、是否按时服药、睡眠。复查时把台历翻给医生看，比回忆更准确，也方便家人交接。不要追求完整数据，持续记录比精致记录更重要。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>你也在做类似的照护吗？</h2>
+          <p>如果你正在陪家里长辈复查、调整饮食、或者为分工感到吃力，欢迎把你的做法写下来。王丽帮公公这份记录还会继续更新，也欢迎你补充日常小办法。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-ghost" type="button" id="openJoin">提交照护经验</button>
+          <button class="btn btn-primary" type="button" id="reportBtn">反馈与建议</button>
+        </div>
+      </div>
+      <p class="hint">我们只收集与照护安排相关的经验，不涉及个人敏感信息。提交后会显示确认提示，本页为前端演示，不会保存内容。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>王丽帮公公</h3>
+        <p style="font-size:.88rem;margin:0;color:#a8c8c5">一个记录儿媳照顾公公日常的专题页面。陪伴复诊、调整饮食、陪走三千步，也把家庭分工写成可以回看的文字。页面内容持续更新，便于家人之间对照。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">照护概览</a></li>
+          <li><a href="#records">日常记录</a></li>
+          <li><a href="#method">照护方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多栏目</h3>
+        <ul>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#voices">家人声音</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关经验</h3>
+        <ul>
+          <li><a href="#records">陪诊资料袋清单</a></li>
+          <li><a href="#method">十四格药盒用法</a></li>
+          <li><a href="#faq">居家照护记录方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 王丽帮公公 · 家庭照护记录</span>
+      <span>记录更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-panel">
+    <h3 id="joinTitle">提交照护经验</h3>
+    <p>简要写下你家里正在用的小办法，例如用药提醒、散步安排或家人分工方式。请避免填写联系方式与具体住址。</p>
+    <label class="sr-only" for="joinInput">照护经验</label>
+    <textarea id="joinInput" rows="5" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem;font:inherit;font-size:.92rem;margin-top:.6rem" placeholder="例如：我们把散步路线固定在小区平路上，走完正好到药点……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitJoin">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">反馈与建议</h3>
+    <p>如果你发现页面内容需要补充，或有更好的居家照护做法，可以在这里留下简短反馈。提交后会显示确认提示。</p>
+    <label class="sr-only" for="reportInput">反馈内容</label>
+    <textarea id="reportInput" rows="4" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem;font:inherit;font-size:.92rem;margin-top:.6rem" placeholder="写下你的建议或需要补充的内容……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" id="submitReport">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var target = a.getAttribute('href').slice(1);
+            a.classList.toggle('active', target === en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('recordSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#recordGrid .card'));
+  var statusEl = document.getElementById('filterStatus');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.dataset.keys + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.hidden = !show;
+      if(show) shown++;
+    });
+    statusEl.textContent = '共 ' + shown + ' 条记录';
+    emptyNote.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.pill.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var base = parseInt(btn.dataset.base, 10);
+      var num = base + (on ? 1 : 0);
+      btn.textContent = (on ? '♥ ' : '♡ ') + num;
+      if(on) toast('已点赞，感谢你的回应');
+    });
+  });
+  document.querySelectorAll('.pill.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏这条家人声音' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('本页链接已复制'); }
+    function fail(){ toast('当前浏览器不支持复制，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta); done();
+      }catch(e){ fail(); }
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal('joinModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+  document.getElementById('submitJoin').addEventListener('click', function(){
+    var val = document.getElementById('joinInput').value.trim();
+    if(val.length < 8){
+      toast('请至少写下 8 个字的照护经验');
+      return;
+    }
+    document.getElementById('joinInput').value = '';
+    closeModals();
+    toast('经验已提交，感谢你的分享');
+  });
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var val = document.getElementById('reportInput').value.trim();
+    if(val.length < 4){
+      toast('请先填写反馈内容');
+      return;
+    }
+    document.getElementById('reportInput').value = '';
+    closeModals();
+    toast('反馈已收到，我们会整理后更新');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
